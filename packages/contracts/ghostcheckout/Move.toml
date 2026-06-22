@@ -1,0 +1,13 @@
+[package]
+name = "ghostcheckout"
+edition = "2024"
+
+[environments]
+testnet = { chain-id = "35834a8a" }
+devnet = { chain-id = "5ea2c653" }
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/devnet" }
+
+[addresses]
+ghostcheckout = "0x0"
